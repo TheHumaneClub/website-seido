@@ -1,0 +1,65 @@
+@font-face {
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: local("AvenirNext-UltraLight"),
+    url("/assets/fonts/theme-AvenirNext-UltraLight.woff2") format("woff2"),
+    url("/assets/fonts/theme-AvenirNext-UltraLight.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-display: block;
+  src:
+    local("AvenirNext-Regular"),
+    url("/assets/fonts/theme-FontFont_FF.Mark.Pro.otf") format("opentype"),
+    url("/assets/fonts/theme-AvenirNext-Regular.woff") format("woff");
+}
+
+
+@font-face {
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src:
+    local("Metropolis-Medium"),
+    url("/assets/fonts/theme-Metropolis-Medium.otf") format("opentype"),
+    url("/assets/fonts/theme-AvenirNext-Medium.woff") format("woff");
+}
+
+
+@font-face {
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src:
+    local("Metropolis-SemiBold"),
+    url("/assets/fonts/theme-Metropolis-SemiBold.otf") format("opentype"),
+    url("/assets/fonts/theme-AvenirNext-DemiBold.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src:
+    local("Metropolis-Bold"),
+    url("/assets/fonts/theme-Metropolis-Bold.otf") format("opentype"),
+    url("/assets/fonts/theme-AvenirNext-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: 'Avenir Next';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src:
+    local("Metropolis-ExtraBold"),
+    url("/assets/fonts/theme-Metropolis-ExtraBold.otf") format("opentype"),
+    url("/assets/fonts/theme-AvenirNext-Heavy.woff2") format("woff2");
+}

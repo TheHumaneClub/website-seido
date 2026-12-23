@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'Avenir';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: local("Avenir-Light"),
+    url("/assets/fonts/composer-Avenir-Light.woff2") format("woff2"),
+    url("/assets/fonts/composer-Avenir-Light.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Avenir';
+  font-style: normal;
+  font-display: block;
+  src:
+    local("Avenir-Regular"),
+    url("/assets/fonts/composer-Avenir-Book.woff2") format("woff2"),
+    url("/assets/fonts/composer-Avenir-Book.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Avenir';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src:
+    local("Avenir-Roman"),
+    url("/assets/fonts/composer-Avenir-Roman.woff2") format("woff2"),
+    url("/assets/fonts/composer-Avenir-Roman.woff") format("woff");
+}
+
+
+@font-face {
+  font-family: 'Avenir';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src:
+    local("Avenir-DemiBold"),
+    url("/assets/fonts/composer-Avenir-Medium.woff2") format("woff2"),
+    url("/assets/fonts/composer-Avenir-Medium.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Avenir';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src:
+    local("Avenir-Heavy"),
+    url("/assets/fonts/composer-Avenir-Heavy.woff2") format("woff2"),
+    url("/assets/fonts/composer-Avenir-Heavy.woff") format("woff");
+}
+
+@font-face {
+  font-family: 'Avenir';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src:
+    local("Avenir-Heavy"),
+    url("/assets/fonts/composer-Avenir-Black.woff2") format("woff2"),
+    url("/assets/fonts/composer-Avenir-Black.woff") format("woff");
+}
